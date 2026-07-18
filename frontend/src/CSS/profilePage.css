@@ -1,0 +1,383 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Madimi+One&display=swap');
+
+.profile-page-container {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+  margin-bottom: 100px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.user-profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 60px 140px;
+  border-radius: 20px;
+  caret-color: transparent;
+  background: linear-gradient(135deg, #3dc07a, rgb(54, 97, 205));
+}
+
+.profile-pic-section img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  margin-left: 5px;
+  border: 5px solid #fff;
+}
+
+.profile-pic-section h6 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.profile-pic-section p {
+  font-size: 16px;
+  color: #fff;
+}
+
+.profile-pic-section form {
+  border: 2px solid black;
+  width: 100px;
+}
+
+.profile-pic-change {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-pic-label {
+  background-color: #004b8d;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* .profile-pic-label svg {
+  margin-right: 0.2rem;
+  font-size: .95rem;
+} */
+
+.profile-preview-buttons {
+  margin-top: 1rem;
+}
+
+.profile-cancel-btn,
+.profile-confirm-btn {
+  background-color: #333333;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0 0.5rem;
+}
+
+.profile-cancel-btn:hover,
+.profile-confirm-btn:hover {
+  background-color: #555;
+}
+
+.profile-counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  width: 400px;
+  height: 200px;
+}
+
+.profile-counter-section {
+  margin: 0 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.profile-counter-dial {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 37px;
+  font-weight: 500;
+  width: 110px;
+  height: 110px;
+  color: #fff;
+  box-sizing: border-box;
+  transition: transform 0.2s;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.profile-counter-section span {
+  font-size: 25px;
+  color: #fff;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.section {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  margin-top: 40px;
+  position: relative;
+}
+
+#main-section {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  font-family: 'Madimi One', sans-serif;
+  position: relative;
+}
+
+.profile-heading-decoration {
+  position: relative;
+  bottom: 45px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 190px;
+  height: 5px;
+  background: linear-gradient(to right, #00a94f, #004b8d);
+  border-radius: 50px;
+}
+
+#mycampaigns-section {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  margin-top: 0px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.campaign-card,
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 20px;
+  text-align: left;
+  max-width: 400px;
+  width: 100%;
+  min-height: 330px;
+  max-height: 330px;
+}
+
+.card p {
+  margin: 10px 0;
+}
+
+.donor-verify-delivery-btn {
+  padding: 5px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  font-size: 15px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+}
+
+.donor-verify-delivery-btn:hover {
+  background-color: #388e3c;
+}
+
+.rider-pickup-btn {
+  padding: 5px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  font-size: 15px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  margin-top: 15px;
+}
+
+.rider-pickup-btn:hover {
+  background-color: #388e3c;
+}
+
+.show-hide-btn {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 20px;
+}
+
+.show-hide-btn:hover {
+  background-color: #555;
+}
+
+.card-list .card:nth-child(n + 5) {
+  display: none;
+}
+
+.card-list.show-all .card {
+  display: block;
+}
+
+.counter-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.counter-section-data {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  border-radius: 50%;
+  padding: 10px;
+  width: 80px;
+  height: 80px;
+}
+
+.counter-dial {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  color: black;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background: white;
+  z-index: 1;
+}
+
+.counter-section-data::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #3dc07a, rgb(54, 97, 205));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.campaigns-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.campaigns-header h2 {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .user-info h6,
+  .campaigns h2,
+  .donations h2 {
+    font-size: 20px;
+  }
+
+  .campaign-card,
+  .donation-card,
+  .volunteer-card {
+    flex: 0 0 250px;
+  }
+
+  .user-profile {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .user-profile img {
+    width: 120px;
+    height: 120px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    margin: auto;
+  }
+
+  .user-profile h6 {
+    font-size: 20px;
+  }
+
+  .user-profile p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .user-profile {
+    padding: 40px;
+  }
+
+  .user-profile img {
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  .user-profile h6 {
+    font-size: 24px;
+  }
+
+  .user-profile p {
+    font-size: 14px;
+  }
+}
